@@ -8,8 +8,13 @@
 
 —cryptoeconomics.com.au
 
-#New topic: Cryptoeconomics
+# New topic: Cryptoeconomics
 
 1. [Vitalik Buterin talking about the topic](https://www.youtube.com/watch?v=pKqdjaH1dRo)
 1. > Cryptoeconomics is about building systems that have certain desired properties using cryptography to prove properties about messages that happened in the past while using economic incentives defined inside the system to encourage desired properties to hold into the future.
 1. [Medium text about it](https://medium.com/@cryptoeconomics/the-blockchain-economy-a-beginners-guide-to-institutional-cryptoeconomics-64bf2f2beec4)
+
+# Technical terms to be familiar with
+
+1. byzantine fault tolerance
+1. robust political economy (are this two actually the same thing?)
