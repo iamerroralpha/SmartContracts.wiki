@@ -6,7 +6,7 @@ In addition to the Ethereum public blockchain, there are numerous versions of Et
 
 # In this platform, several Dapps have been developed and many interesting ideas have arised:
 
-* [Augur](https://augur.net/), which is a Decentralized Prediction Market.
+* [Augur](https://augur.net/), which is a Decentralized Prediction Market. [They even have this awesome paper and many posts!](https://medium.com/@AugurProject/augur-master-plan-42dda65a3e3d)
 * [Digix](https://digix.global/) which tokenizes gold on Ethereum.
 * [Maker]( https://makerdao.com/) which is a Decentralized Autonomous Organization
 
